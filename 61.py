@@ -1,5 +1,13 @@
 import json
 
+
+with open("61_dati.txt", "w", encoding="utf-8") as f:
+    f.write("Pirmā rinda\n")
+
+with open("61_dati.txt", "r", encoding="utf-8") as f:
+    print(f.read())
+
+    
 dati = {
     "vards": "Edgars",
     "punkti": 100,
