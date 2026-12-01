@@ -1,4 +1,4 @@
-id,teksts,izvele_a,merkis_a
-1,Tu atrodies senā un biloloģiski daudzveidīgā mežā. Visapkārt ir daudz un dažādi koki.,Skriet,2
-2,Tu aizskrien līdz ezeram.,Peldēt,3
-3,"Tu peldi ezerā, līdz iegraugi salu un restorānu. ",Iet vakariņās,4
+id,teksts,izvele_a,merkis_a,izvele_b,merkis_b
+1,Tu atrodies senā un biloloģiski daudzveidīgā mežā. Visapkārt ir daudz un dažādi koki.,Skriet,2,Pastāvēt,1
+2,Tu aizskrien līdz ezeram.,Peldēt,3,Pāriet krastu,1
+3,"Tu peldi ezerā, līdz iegraugi salu un restorānu. ",Iet vakariņās,1,Doties mājās,2
