@@ -1,4 +1,4 @@
-[
+
  [
     {"teksts": "Cik ir 2 + 2?", "varianti": ["3","4","5"], "pareizais": 1},
     {"teksts": "Kāda ir Latvijas galvaspilsēta?", "varianti": ["Rīga","Liepāja","Daugavpils"], "pareizais": 0},
@@ -11,4 +11,3 @@
     {"teksts": "Cik ir 10 * 3?", "varianti": ["30","13","103"], "pareizais": 0},
     {"teksts": "Ar kuru indeksu sākas saraksts Pythonā?", "varianti": ["1","-1","0"], "pareizais": 2}
 ]   
-]
