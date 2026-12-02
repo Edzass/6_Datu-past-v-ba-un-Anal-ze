@@ -9,6 +9,3 @@ def ielade_jautajumus(fails="66_jautajumi.json"):
     except (FileNotFoundError, json.JSONDecodeError):
         print("Neizdevās nolasīt jautājumus.")
         return []
-
-jautajumi = ielade_jautajumus()
-print(f"Ielādēti {len(jautajumi)} jautājumi.")
